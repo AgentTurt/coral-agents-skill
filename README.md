@@ -14,6 +14,8 @@ This skill helps you design, scaffold, and build Kotlin/Koog agents that connect
 
 When a user wants to build an agent, run through this wizard one question at a time. Use the answers to generate a complete `coral-agent.toml`, tailored system prompt, and `Main.kt` scaffold.
 
+> **Idea still fuzzy?** If the user hasn't decided single-agent vs. multi-agent, the archetype, or the inputs/outputs/tools, run the **`skills/idea-refine`** skill first. It sharpens a rough idea into a concept brief whose entries map straight onto Questions 1–4 below — one wizard pass per agent in the brief.
+
 ### Question 1 — Archetype
 
 Ask:
